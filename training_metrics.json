@@ -1,0 +1,11 @@
+{
+  "rows": 2699,
+  "classes": 18,
+  "prompts": 150,
+  "validation_rows": 684,
+  "accuracy": 0.24415204678362573,
+  "balanced_accuracy": 0.2441520467836257,
+  "macro_f1": 0.1890991481205721,
+  "validation_split": "GroupShuffleSplit by prompt_id; 25% prompts; random_state=42",
+  "warning": "Scores are model estimates, not proof of authorship. Human text and unknown models are not represented."
+}
